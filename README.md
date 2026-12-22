@@ -3,10 +3,11 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nasrullah-dilshad-6419a734a">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://nasrullah-dilshad.vercel.app/">Official Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/nasrullahdilshad/">LinkedIn</a> &nbsp; / &nbsp;
+  <a href="https://www.instagram.com/nasrullah_dilshad/">Instagram</a> &nbsp; / &nbsp;
   <a href="mailto:nasrullahdilshad0@gmail.com">Email</a> &nbsp; / &nbsp;
-  <a href="./assets/cv/Nasrullah-Dilshad-CV.pdf">Resume</a> &nbsp; / &nbsp;
-  <a href="https://orcid.org/0009-0007-7736-7248">ORCID</a>
+  <a href="./assets/cv/Nasrullah-Dilshad-CV.pdf">Resume</a>
 </p>
 
 ### A little about me
@@ -16,7 +17,8 @@ I'm Nasrullah, a full-stack web developer based in Karachi, Pakistan. I build re
 - **Frontend:** JavaScript, TypeScript, React, Next.js, Tailwind CSS
 - **Backend:** Node.js, Express, Python, Flask, REST APIs
 - **Data & tools:** MongoDB, Mongoose, SQLite, Git, Postman, Figma
-- **Education:** BS in Computer Science (VU) · ADSE (Aptech)
+- **Official Website:** [https://nasrullah-dilshad.vercel.app/](https://nasrullah-dilshad.vercel.app/)
+- **Education:** Bachelor of Science (BS) in Computer Science — University of Greater Manchester (expected 2027) · 3-Year Course Completed (Aptech Learning)
 
 <img src="./assets/selected-work-motion-v2.svg" width="100%" alt="Selected work: Inside-Hunters-SFC, LuxuryStay, ElevateX-Fitness, and Portfolio-N" />
 
